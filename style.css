@@ -165,3 +165,49 @@ nav a:hover {
 .skill-card h3 {
     color: #263b5e;
 }
+
+/* 制作実績 */
+.works {
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.works h2 {
+    text-align: center;
+    color: #263b5e;
+}
+
+.works-description {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.works-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.work-card {
+    flex: 1;
+    background-color: #f0f4f8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.work-image {
+    height: 150px;
+    background-color: #dce5f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: #263b5e;
+    font-weight: bold;
+}
+
+.work-card h3 {
+    color: #263b5e;
+}
