@@ -38,3 +38,24 @@ footer {
     text-align: center;
     padding: 15px;
 }
+
+/* ナビゲーション */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* マウスを乗せたとき */
+nav a:hover {
+    color: #80d4ff;
+}
