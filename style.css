@@ -211,3 +211,34 @@ nav a:hover {
 .work-card h3 {
     color: #263b5e;
 }
+
+/* お問い合わせ */
+.contact {
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #263b5e;
+}
+
+.contact-info {
+    margin-top: 25px;
+}
+
+.contact-info a {
+    display: inline-block;
+    background-color: #263b5e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.contact-info a:hover {
+    background-color: #42618e;
+}
