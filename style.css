@@ -129,3 +129,39 @@ nav a:hover {
 .hobby-card h3 {
     color: #263b5e;
 }
+
+/* スキル紹介 */
+.skills {
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.skills h2 {
+    text-align: center;
+    color: #263b5e;
+}
+
+.skills-description {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.skills-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card {
+    flex: 1 1 40%;
+    background-color: #f0f4f8;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.skill-card h3 {
+    color: #263b5e;
+}
