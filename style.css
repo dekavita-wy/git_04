@@ -242,3 +242,59 @@ nav a:hover {
 .contact-info a:hover {
     background-color: #42618e;
 }
+
+/* デザインの仕上げ */
+
+/* ページ全体の文字と行間 */
+body {
+    line-height: 1.6;
+}
+
+/* セクションの見出し */
+section h2 {
+    border-bottom: 2px solid #dce5f0;
+    padding-bottom: 10px;
+}
+
+/* カードに影をつける */
+.hobby-card,
+.skill-card,
+.work-card {
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* カードにマウスを乗せたとき */
+.hobby-card:hover,
+.skill-card:hover,
+.work-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .profile-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hobby-cards,
+    .works-cards {
+        flex-direction: column;
+    }
+
+    .skills-cards {
+        flex-direction: column;
+    }
+
+    section {
+        padding: 25px;
+    }
+}
