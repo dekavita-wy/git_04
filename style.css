@@ -94,3 +94,38 @@ nav a:hover {
 .profile-text {
     line-height: 1.8;
 }
+
+/* 趣味紹介 */
+.hobby {
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.hobby h2 {
+    text-align: center;
+    color: #263b5e;
+}
+
+.hobby-description {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hobby-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.hobby-card {
+    flex: 1;
+    background-color: #f0f4f8;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.hobby-card h3 {
+    color: #263b5e;
+}
