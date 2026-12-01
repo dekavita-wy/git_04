@@ -59,3 +59,38 @@ nav a {
 nav a:hover {
     color: #80d4ff;
 }
+
+/* プロフィール */
+.profile {
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.profile h2 {
+    text-align: center;
+    color: #263b5e;
+}
+
+.profile-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    background-color: #dce5f0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.profile-text {
+    line-height: 1.8;
+}
